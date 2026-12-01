@@ -231,6 +231,7 @@
     "calendar.text_d1597c51ed": "原神",
     "calendar.text_d694fb6a44": "暂时无法读取{label}官方活动公告，请稍后再试。",
     "calendar.text_ed692ab927": "暂时无法生成图片",
+    "calendar.render_failed": "日历图片生成失败，已改用文字发送",
     "genshin-calendar-theme.text_0008bef9ff": "天光",
     "genshin-calendar-theme.text_0b829e82db": "风雅",
     "genshin-calendar-theme.text_0b93dbd19e": "稻妻",

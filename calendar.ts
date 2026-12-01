@@ -4,7 +4,7 @@ const $t = createTextTranslator("guides", messageCatalog.messages);
 import { builtinResourceDirectory } from "../../lib/builtin-resources.ts";
 import { fileURLToPath } from "node:url";
 import type { CommandReply } from "../../lib/commands.ts";
-import { ImageSizeLimitError } from "@lotus-yunzai/skia";
+import { ImageSizeLimitError, imageRenderFailureCategory } from "@lotus-yunzai/skia";
 import { createCalendarSource, type CalendarData, type CalendarGame } from "./calendar-data.ts";
 import { createZzzOfficialCalendar } from "./zzz-official-calendar.ts";
 import { genshinWishCountdown, matchesGenshinWishCountdown } from "./genshin-wish-countdown.ts";
@@ -56,6 +56,9 @@ function createGameCalendar(game: CalendarGame, options: CalendarOptions = {}) {
       return { type: "image", file: png };
     } catch (error) {
       signal?.throwIfAborted();
+      console.warn($t("calendar.render_failed"), {
+        game, stage: "render", category: imageRenderFailureCategory(error),
+      });
       const reason = error instanceof ImageSizeLimitError ? $t("calendar.text_6a99c28ec2") : $t("calendar.text_ed692ab927");
       return formatCalendarText(table, config.label, list ? $t("calendar.text_9c5b0506c1") : $t("calendar.text_a00f295cfb"), reason);
     }

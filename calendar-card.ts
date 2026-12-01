@@ -343,7 +343,7 @@ export async function renderCalendar(data: CalendarData, mode: "calendar" | "lis
     return renderPng(Math.ceil(width * scale), Math.ceil(height * scale), c => {
       c.scale(scale, scale);
       draw(c);
-    }, "gpu", { allowHalfScale: scale === 4, renderScale: scale });
+    }, "auto", { allowHalfScale: scale === 4, renderScale: scale });
   };
   const limit = options.inlineImageByteLimit ?? Infinity;
   const standard = nativeImageRasterScale() === 4;
