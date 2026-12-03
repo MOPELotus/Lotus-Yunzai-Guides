@@ -164,7 +164,7 @@ export async function renderCalendar(data: CalendarData, mode: "calendar" | "lis
       if (!path) continue;
       try {
         if (!loadedFonts.has(path)) {
-          FontLibrary.use(name, [path]);
+          FontLibrary.load(name, [path]);
           loadedFonts.add(path);
         }
         if (name === fontName) family = fontName;

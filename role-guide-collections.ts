@@ -81,9 +81,8 @@ const zzzImageProcess = "image/resize,s_1200/quality,q_90/auto-orient,0/interlac
 const materialImageProcess = "image//resize,s_1000/quality,q_80/auto-orient,0/interlace,1/format,jpg";
 
 function guidePostImages(post: Record<string, unknown>) {
-  const cover = object(post.cover).url;
   return objects(post.image_list).filter(image => typeof image.url === "string" &&
-    image.url !== cover && String(image.format).toLowerCase() !== "gif");
+    String(image.format).toLowerCase() !== "gif");
 }
 
 function selectZzzImage(posts: readonly Record<string, unknown>[], name: string): string | undefined {

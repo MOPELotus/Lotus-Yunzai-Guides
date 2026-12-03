@@ -39,3 +39,5 @@
 - 配队索引与原图通过运行时 Git 从 Mora 资源库的 `master` 分支读取。初次迁移对照提交为 `85231a2a1dc2ea0c1c67568a97ac3e144e734b72`。作者为茗血茶和卡玛sei亚。[配队图来源](https://www.miyoushe.com/ys/collection/1070358)、[阵容图来源](https://www.miyoushe.com/ys/collection/491538)、[Mora 资源库](https://gitee.com/Rrrrrrray/mora-plugin-res)
 - 角色攻略沿用 Rrrrrrray 的 Mora-Plugin 同一版本的 `apps/roleGuides.js`、`model/roleGuide.js` 与三个默认攻略配置，按原作者从 Mora 资源库和米游社合集读取图片。星铁角色别名及 ID/名称来自 Miao 同一提交里的 `resources/meta-sr/character/`。[Mora-Plugin](https://gitee.com/Rrrrrrray/mora-plugin)、[Mora 资源库](https://gitee.com/Rrrrrrray/mora-plugin-res)
 - 三款游戏的活动日历依据同一 Miao 提交里的 `apps/wiki/Calendar.js`、`CalendarSr.js`、`CalendarZZZ.js` 及 `resources/wiki/calendar.html`、`calendar.css`。原神材料轮换沿用 `resources/meta-gs/material/daily.js`。[喵喵日历源文件](https://github.com/MOPELotus/miao-plugin/tree/2860761836069af80bacee5cb85b6dd2e91ea0b0/apps/wiki)
+
+参考 Mora 提交 5a1e78b2 适配米游社攻略合集封面候选，在缺少正文图片时恢复帖子封面作为候选以避免仅含封面的一图流被漏掉，同时保留已有安全 URL、旧图与失败回退逻辑。

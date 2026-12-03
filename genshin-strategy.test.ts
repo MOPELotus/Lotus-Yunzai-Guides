@@ -37,7 +37,7 @@ test("原神编号攻略读取原作者和旧缓存，默认入口保留普通�
         post: { subject: "【早柚】" },
         cover: { url: "https://upload-bbs.miyoushe.com/cover.png" },
         image_list: [
-          { size: 900, url: "https://upload-bbs.miyoushe.com/cover.png" },
+          { size: 90, url: "https://upload-bbs.miyoushe.com/cover.png" },
           { size: 800, format: "GIF", url: "https://upload-bbs.miyoushe.com/sayu.gif" },
           { size: 200, url: "https://upload-bbs.miyoushe.com/sayu-5.png" },
         ],
